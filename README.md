@@ -16,7 +16,7 @@ Arwen works fully offline, with no accounts, ads or tracking.
 Get it free from the Microsoft Store:
 
 - [**Arwen (India)**](https://apps.microsoft.com/detail/9NFVZVVN33CB)
-- **Arwen (U.S. and International)**: coming soon to the Microsoft Store
+- **Arwen (U.S. and International)**:[(https://apps.microsoft.com/detail/9nw16crh9gkj)](https://apps.microsoft.com/detail/9nw16crh9gkj?hl=en-US&gl=US)
 
 ## macOS
 
